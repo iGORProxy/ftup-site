@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="uk">
 <head>
 <meta charset="utf-8">
@@ -6,89 +6,481 @@
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WT3VL92B"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('set','allow_google_signals',false);gtag('set','allow_ad_personalization_signals',false);
 document.addEventListener('click',function(e){var a=e.target.closest?e.target.closest('a[href]'):null;if(!a)return;var h=a.getAttribute('href')||'',c=h.replace(/\/$/,''),n='';if(h.indexOf('t.me/ihor_petrovskyi')>-1)n='ask_training';else if(h.indexOf('upex.app')>-1)n='upex_click';else if(h.indexOf('facebook.com/groups/ftup.ua')>-1||h.indexOf('#doluchytysia')>-1)n='join_group';else if(c==='https://t.me/FTUPua'||c==='https://www.facebook.com/FTUP.ua'||c==='https://www.instagram.com/ftup.ua')n='channel_click';else if(/^https?:\/\//.test(h)&&h.indexOf('//ftup.org.ua')<0)n='source_click';if(n)gtag('event',n,{link_text:(a.textContent||'').trim().slice(0,60),link_url:h.slice(0,100)});});</script>
-<title>Бібліотека ФТуП — настанови й огляди для дитячого фізичного терапевта</title>
-<meta name="description" content="Онлайн-бібліотека для дитячих фізичних терапевтів: ≈1200 настанов, оглядів і українських нормативних документів з описами українською, 207 клінічних тем, «Ключове для ФТ», щоденні новини фахових журналів. Учасникам спільноти ФТуП — безкоштовно.">
+<title>Бібліотека ФТуП — настанови й огляди для дитячого фізичного терапевта українською</title>
+<meta name="description" content="1200+ клінічних настанов, оглядів і наказів МОЗ для дитячого фізичного терапевта: за темами, з тезами українською і посиланнями на офіційні джерела. Учасникам педіатричної підгрупи УАФТ — безкоштовно.">
 <link rel="canonical" href="https://ftup.org.ua/biblioteka/">
 <link rel="icon" href="/assets/favicon.png" type="image/png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="uk_UA">
 <meta property="og:url" content="https://ftup.org.ua/biblioteka/">
 <meta property="og:title" content="Бібліотека ФТуП">
-<meta property="og:description" content="Онлайн-бібліотека для дитячих фізичних терапевтів: ≈1200 настанов, оглядів і українських нормативних документів з описами українською, 207 клінічних тем, «Ключове для ФТ», щоденні новини фахових журналів. Учасникам спільноти ФТуП — безкоштовно.">
+<meta property="og:description" content="1200+ клінічних настанов, оглядів і наказів МОЗ для дитячого фізичного терапевта: за темами, з тезами українською і посиланнями на офіційні джерела. Учасникам педіатричної підгрупи УАФТ — безкоштовно.">
 <meta property="og:image" content="https://ftup.org.ua/assets/hero.jpg">
-<link rel="stylesheet" href="/assets/site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Бібліотека ФТуП", "description": "Онлайн-бібліотека для дитячих фізичних терапевтів: ≈1200 настанов, оглядів і українських нормативних документів з описами українською, 207 клінічних тем, «Ключове для ФТ», щоденні новини фахових журналів. Учасникам спільноти ФТуП — безкоштовно.", "url": "https://ftup.org.ua/biblioteka/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Бібліотека ФТуП", "description": "1200+ клінічних настанов, оглядів і наказів МОЗ для дитячого фізичного терапевта: за темами, з тезами українською і посиланнями на офіційні джерела. Учасникам педіатричної підгрупи УАФТ — безкоштовно.", "url": "https://ftup.org.ua/biblioteka/"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F6F4F0; --surface:#FFFFFF; --ink:#12262E; --text:#41565F; --muted:#6B7C84;
+  --line:#E4E0D8; --brand:#1C3A45; --brand-2:#26505E; --teal:#0F6E6E; --teal-soft:#DDEDEB;
+  --gold:#F2C94C; --gold-soft:#FBF1D2; --radius:18px; --shadow:0 1px 2px rgba(18,38,46,.06),0 8px 24px rgba(18,38,46,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Onest,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{color:var(--ink);line-height:1.15;margin:0}
+h1{font-size:clamp(34px,4.6vw,52px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;letter-spacing:-.015em}
+h3{font-size:19px;font-weight:700}
+p{margin:0}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:88px 0}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--text);max-width:640px}
+.center{text-align:center}.center .lead{margin:16px auto 0}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 26px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(28,58,69,.25)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-1px)}
+.btn-ghost{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:#cfc9bd}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(246,244,240,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo b{font-size:22px;font-weight:800;color:var(--ink);letter-spacing:-.01em}
+.logo span{font-size:11px;line-height:1.2;color:var(--muted);border-left:1px solid var(--line);padding-left:10px}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:15px;font-weight:500}
+.nav ul a{text-decoration:none;color:var(--text)}.nav ul a:hover{color:var(--ink)}
+.nav .btn{padding:10px 18px;font-size:15px}
+@media(max-width:860px){.nav ul{display:none}}
+
+/* hero */
+.hero{padding:64px 0 72px;background:radial-gradient(900px 420px at 85% 10%,#E3EFEC 0,transparent 60%),radial-gradient(700px 380px at 0% 100%,#F3EAD3 0,transparent 60%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.pill{font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--brand);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.hero p.lead{margin:22px 0 30px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.cta-note{font-size:14px;color:var(--muted);margin-top:14px}
+@media(max-width:960px){.hero-grid{grid-template-columns:1fr}.devices{order:2}}
+
+/* device mockups */
+.devices{position:relative;min-height:440px}
+.laptop{position:absolute;left:0;top:10px;width:86%;background:#1d2a30;border-radius:16px 16px 6px 6px;padding:12px 12px 0;box-shadow:0 30px 60px rgba(18,38,46,.22)}
+.laptop:after{content:"";display:block;height:14px;margin:0 -28px;background:linear-gradient(#cfd5d8,#aeb6ba);border-radius:0 0 14px 14px}
+.screen{background:var(--bg);border-radius:8px 8px 0 0;overflow:hidden;height:340px;font-size:11px}
+.phone{position:absolute;right:0;bottom:-10px;width:170px;background:#1d2a30;border-radius:30px;padding:9px;box-shadow:0 24px 50px rgba(18,38,46,.28)}
+.phone .screen{border-radius:22px;height:340px}
+@media(max-width:520px){.devices{min-height:380px}.laptop{width:100%}.phone{width:150px}.phone .screen{height:300px}}
+
+/* mini UI inside mockups */
+.ui-top{display:flex;align-items:center;justify-content:space-between;background:#fff;padding:8px 12px;border-bottom:1px solid var(--line)}
+.ui-top b{color:var(--ink);font-size:12px}
+.ui-tabs{display:flex;gap:4px}.ui-tabs i{font-style:normal;padding:3px 8px;border-radius:6px;color:var(--muted)}.ui-tabs i.on{background:var(--teal-soft);color:var(--teal);font-weight:700}
+.ui-body{padding:12px 14px}
+.ui-crumb{color:var(--teal);font-size:10px}
+.ui-h{color:var(--ink);font-weight:800;font-size:16px;margin:4px 0 8px;line-height:1.2}
+.ui-btns{display:flex;gap:6px;margin-bottom:10px}.ui-btns span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:3px 9px;font-size:10px;color:var(--ink)}.ui-btns span.g{color:var(--teal);border-color:#bfdad8}
+.ui-short{background:#fff;border-left:3px solid var(--teal);border-radius:8px;padding:8px 10px;color:var(--ink);line-height:1.45}
+.ui-short small{display:block;font-size:9px;font-weight:700;letter-spacing:.08em;color:var(--teal);margin-bottom:3px}
+.ui-card{background:#fff;border-radius:10px;padding:9px 11px;margin-top:9px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.ui-card b{display:block;color:var(--ink);font-size:11.5px;line-height:1.3}
+.ui-card em{display:block;font-style:normal;color:var(--muted);font-size:9.5px;margin:2px 0 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tag{display:inline-block;font-size:9px;font-weight:700;background:var(--gold-soft);color:#7a5b00;border-radius:4px;padding:1px 5px;margin-right:4px}
+.ui-kp{background:#F3F5F4;border-radius:6px;padding:6px 8px;margin-top:6px;color:var(--ink);line-height:1.4;font-size:10px}
+.ui-search{margin:10px 12px;background:#fff;border:1.5px solid var(--teal);border-radius:10px;padding:7px 10px;color:var(--ink);font-size:11px}
+.ui-res{margin:0 12px;background:#fff;border-radius:10px;overflow:hidden}
+.ui-res div{padding:7px 10px;border-bottom:1px solid #EEF0EF;color:var(--ink);font-size:10.5px;line-height:1.3}
+.ui-res div small{display:block;color:var(--muted);font-size:9px}
+.ui-res .hd{font-size:8.5px;font-weight:700;letter-spacing:.08em;color:var(--muted);background:#FAFAF8}
+
+/* stats */
+.stats{padding:0;margin-top:-8px}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{background:var(--surface);border-radius:var(--radius);padding:22px 22px;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:34px;font-weight:800;color:var(--ink);letter-spacing:-.02em;line-height:1.1}
+.stat span{font-size:14.5px;color:var(--text)}
+@media(max-width:860px){.stats-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* compare */
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:44px}
+.col{border-radius:var(--radius);padding:30px}
+.col.bad{background:#EFECE6}
+.col.good{background:var(--brand);color:#D9E6E9}
+.col.good h3{color:#fff}
+.col h3{margin-bottom:18px}
+.col ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.col li{display:flex;gap:12px;align-items:flex-start}
+.col li:before{flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:800;margin-top:2px}
+.col.bad li:before{content:"–";background:#DDD8CE;color:#7A746A}
+.col.good li:before{content:"✓";background:var(--gold);color:var(--brand)}
+@media(max-width:760px){.compare{grid-template-columns:1fr}}
+
+/* scenarios */
+.scen{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+.sc{background:var(--surface);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.sc q{display:block;font-size:19px;font-weight:700;color:var(--ink);quotes:"«" "»";line-height:1.35}
+.sc .arrow{margin:16px 0 10px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+.sc p{font-size:15.5px}
+@media(max-width:900px){.scen{grid-template-columns:1fr}}
+
+/* features */
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+.f{background:var(--surface);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+.f .ic{width:44px;height:44px;border-radius:12px;background:var(--teal-soft);display:grid;place-items:center;margin-bottom:16px}
+.f .ic svg{width:22px;height:22px;stroke:var(--teal);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.f h3{margin-bottom:8px}
+.f p{font-size:15.5px}
+@media(max-width:900px){.feat{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.feat{grid-template-columns:1fr}}
+
+/* showcase */
+.show{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:44px;align-items:start}
+.shot{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.shot .screen{height:auto;border-radius:0;font-size:12px}
+.shot figcaption{padding:16px 20px;font-size:15px;border-top:1px solid var(--line)}
+.shot figcaption b{color:var(--ink)}
+figure{margin:0}
+@media(max-width:860px){.show{grid-template-columns:1fr}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px;counter-reset:s}
+.step{background:var(--surface);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow);counter-increment:s}
+.step:before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--brand);color:#fff;font-weight:800;margin-bottom:14px}
+.step h3{margin-bottom:6px}
+.step p{font-size:15.5px}
+@media(max-width:860px){.steps{grid-template-columns:1fr}}
+
+/* access */
+.access{background:var(--brand);color:#CFDEE2}
+.access h2,.access h3{color:#fff}
+.access .eyebrow{color:var(--gold)}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
+.plan{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:30px;display:flex;flex-direction:column}
+.plan.hl{background:#fff;color:var(--text);border-color:#fff}
+.plan.hl h3{color:var(--ink)}
+.plan .who{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.plan.hl .who{color:var(--teal)}
+.plan .price{font-size:40px;font-weight:800;color:#fff;margin:6px 0 12px;letter-spacing:-.02em}
+.plan.hl .price{color:var(--ink)}
+.plan ul{margin:16px 0 26px;padding-left:20px;display:grid;gap:6px;font-size:15.5px}
+.plan .btn{margin-top:auto;align-self:flex-start}
+.plan:not(.hl) .btn{background:var(--gold);color:var(--brand);box-shadow:none}
+@media(max-width:760px){.plans{grid-template-columns:1fr}}
+
+/* trust */
+.trust{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.trust ul{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:16px}
+.trust li{display:flex;gap:14px}
+.trust li b{color:var(--ink)}
+.trust li i{flex:none;width:28px;height:28px;border-radius:8px;background:var(--gold-soft);display:grid;place-items:center;font-style:normal;color:#7a5b00;font-weight:800}
+.author{background:var(--surface);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+.author .av{width:56px;height:56px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:20px;margin-bottom:14px}
+.author b{display:block;color:var(--ink);font-size:18px}
+.author small{display:block;color:var(--muted);margin-bottom:12px}
+.author p{font-size:15.5px}
+@media(max-width:860px){.trust{grid-template-columns:1fr}}
+
+/* faq */
+.faq{max-width:820px;margin:40px auto 0}
+details{background:var(--surface);border-radius:14px;padding:0 22px;margin-bottom:10px;box-shadow:var(--shadow)}
+summary{cursor:pointer;list-style:none;padding:20px 30px 20px 0;font-weight:700;color:var(--ink);position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:0;top:16px;font-size:24px;color:var(--teal);font-weight:500}
+details[open] summary:after{content:"–"}
+details p{padding:0 0 20px;font-size:15.5px}
+
+/* final */
+.final{text-align:center;background:radial-gradient(700px 300px at 50% 0,#E3EFEC 0,transparent 70%)}
+.final .cta-row{justify-content:center;margin-top:28px}
+
+footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(--muted)}
+.foot{display:flex;flex-wrap:wrap;gap:16px 28px;justify-content:space-between;align-items:center}
+.foot nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+.foot a{text-decoration:none}.foot a:hover{color:var(--ink)}
+@media(max-width:600px){section{padding:64px 0}}
+</style>
 </head>
 <body>
-<header class="header" id="top"><div class="wrap">
-  <a class="brand" href="/" aria-label="ФТуП, Фізична Терапія у Педіатрії: на головну"><b>ФТуП</b><span>Фізична Терапія<br>у Педіатрії</span></a>
-  <nav class="nav" id="nav" aria-label="Головне меню"><a href="/#pro">Про спільноту</a><a href="/podii/">Події</a><a href="/blog/">Блог</a><a href="/materialy/">Матеріали</a><a href="/fakhivtsi/">Фахівці</a><a href="/#upex">UPEx</a></nav>
-  <a class="btn btn-out btn-sm" href="/#doluchytysia">Долучитися</a>
-  <button class="menu-btn" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg></button>
-</div></header>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/" aria-label="ФТуП: на головну сайту"><b>ФТуП</b><span>Фізична Терапія<br>у Педіатрії</span></a>
+    <ul>
+      <li><a href="#vseredyni">Що всередині</a></li>
+      <li><a href="#yak">Як це виглядає</a></li>
+      <li><a href="#dostup">Доступ</a></li>
+      <li><a href="#faq">Питання</a></li>
+      <li><a href="/">Сайт ФТуП</a></li>
+    </ul>
+    <a class="btn btn-primary" href="https://biblioteka.ftup.org.ua">Увійти</a>
+  </div>
+</header>
+
 <main>
-<!-- Лендінг бібліотеки (опубліковано 29.11.2026): на час бета-тестування (власник 29.11.2026) — без ціни й оплати, доступ через Telegram; після бети — картку «1000 грн на рік» з кнопкою на pay.ftup.org.ua -->
-<section class="hero"><div class="wrap">
-  <div class="hero-top">
-    <h1>Бібліотека ФТуП</h1>
-    <p>Усе потрібне дитячому фізичному терапевту в одному місці: клінічні настанови, систематичні огляди, протоколи й українські нормативні документи — з описами українською, розкладені за клінічними темами, з посиланнями на офіційні джерела.</p>
-    <a class="btn btn-ink" href="https://biblioteka.ftup.org.ua">Увійти в бібліотеку</a>
-    <a class="btn btn-out" href="#dostup">Як отримати доступ</a>
-  </div>
-  <dl class="stats">
-    <div><dt>≈1200</dt><dd>настанов, оглядів, протоколів і нормативних документів</dd></div>
-    <div><dt>207</dt><dd>клінічних тем — від ЦП і кривошиї до PICU і бойової травми</dd></div>
-    <div><dt>530</dt><dd>ключових документів з тезами «Ключове для ФТ» українською</dd></div>
-  </dl>
-</div></section>
 
-<section class="sec" id="shcho"><div class="wrap">
-  <h2>Що всередині</h2>
-  <p class="intro">Ми прочитали кожен документ і відібрали те, що потрібно у щоденній роботі з дітьми. Документи не перепродаємо: кожен відкривається з офіційного сайту автора чи видавця.</p>
-  <div class="res">
-    <div class="re"><span class="meta">Теми</span><h3>Клінічні теми з ядром</h3><p>Для кожного стану — кілька головних документів: українські накази й протоколи, клінічні настанови, практичні посібники, систематичні огляди. «Почати з цього» підказує, з чого почати.</p></div>
-    <div class="re"><span class="meta">Коротко</span><h3>«Ключове для ФТ»</h3><p>3–5 практичних тез із документа українською — що робити, як часто, коли скеровувати — з посиланням на місце в тексті.</p></div>
-    <div class="re"><span class="meta">Українською</span><h3>Опис і переклад назви</h3><p>Кожен документ — з коротким описом українською й перекладом назви. Англійські статті можна відкрити в машинному перекладі одним натиском.</p></div>
-    <div class="re"><span class="meta">Пошук</span><h3>Пошук простими словами</h3><p>«Дитина не сидить», «кривошия вправи», номер наказу МОЗ — пошук розуміє українську й англійську, синоніми й одруківки.</p></div>
-    <div class="re"><span class="meta">Новини</span><h3>Свіжі статті щодня</h3><p>Нові публікації 18 фахових журналів з дитячої фізичної терапії й реабілітації, з назвами українською.</p></div>
-    <div class="re"><span class="meta">Добірки</span><h3>Місце роботи й стартові добірки</h3><p>ВІТН, PICU, раннє втручання, школа, амбулаторія — що мати під рукою саме там, де ви працюєте.</p></div>
-  </div>
-</div></section>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="pills"><span class="pill">Для дитячих ФТ</span><span class="pill">Українською</span><span class="pill">Лише першоджерела</span></div>
+      <h1>Відповідь з настанови — за дві хвилини, українською</h1>
+      <p class="lead">Бібліотека ФТуП — 1200+ клінічних настанов, оглядів і наказів МОЗ, розкладених за темами дитячої фізичної терапії. Для кожного документа — опис і ключові тези українською та посилання на офіційне джерело.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#dostup">Отримати доступ</a>
+        <a class="btn btn-ghost" href="https://biblioteka.ftup.org.ua">Увійти в бібліотеку</a>
+      </div>
+      <p class="cta-note">Для учасників педіатричної підгрупи УАФТ — безкоштовно. Вхід через Google, без окремого пароля.</p>
+    </div>
 
-<section class="sec" id="dostup"><div class="wrap">
-  <h2>Доступ</h2>
-  <div class="res">
-    <div class="re"><span class="meta">Учасникам ФТуП</span><h3>Безкоштовно</h3><p>Якщо ви в фаховій групі ФТуП, напишіть у Telegram, з якої пошти Google входите, — і бібліотека відкриється.</p><p><a class="link" href="https://t.me/ihor_petrovskyi" target="_blank" rel="noopener">Написати в Telegram</a></p></div>
-    <div class="re"><span class="meta">Іншим фахівцям</span><h3>Бета-тестування</h3><p>Зараз бібліотека відкрита для тестування. Щоб отримати доступ, напишіть у Telegram: імʼя та прізвище, посаду, місце роботи і пошту Google, з якою входитимете.</p><p><a class="link" href="https://t.me/ihor_petrovskyi" target="_blank" rel="noopener">Написати в Telegram</a></p></div>
+    <div class="devices" aria-hidden="true">
+      <div class="laptop"><div class="screen">
+        <div class="ui-top"><b>ФТуП бібліотека</b><div class="ui-tabs"><i>Каталог</i><i class="on">Теми</i><i>Добірки</i><i>Новини</i></div></div>
+        <div class="ui-body">
+          <div class="ui-crumb">Теми / Ортопедія</div>
+          <div class="ui-h">Вроджена мʼязова кривошия (ВМК)</div>
+          <div class="ui-btns"><span>Зберегти тему</span><span class="g">✦ Запитати українською</span><span>Поділитися</span></div>
+          <div class="ui-short"><small>КОРОТКО</small>Немовля з позиційною перевагою чи обмеженням рухів шиї — одразу до ФТ. Перший вибір — пасивне розтягування, активні рухи, адаптація середовища й навчання батьків.</div>
+          <div class="ui-card"><b>Фізична терапія при вродженій мʼязовій кривошиї. Клінічна настанова</b><em>APTA Academy of Pediatric PT · Physical Therapy Management of Congenital Muscular Torticollis</em><span class="tag">Почати з цього</span><span class="tag">Ядро</span>Настанова · 2024
+            <div class="ui-kp">Усім батькам у перші 2–3 дні пояснити: гра на животі під наглядом 2–3 рази на день…</div></div>
+        </div>
+      </div></div>
+      <div class="phone"><div class="screen">
+        <div class="ui-search">🔍 дитина не сидить</div>
+        <div class="ui-res">
+          <div class="hd">ТЕМИ</div>
+          <div>Затримка моторного розвитку: ідентифікація й направлення<small>Розвиток дитини · 7 документів</small></div>
+          <div>Типовий моторний розвиток і віхи<small>Розвиток дитини</small></div>
+          <div class="hd">ДОКУМЕНТИ</div>
+          <div>Віхи розвитку для нагляду за розвитком<small>AAP, CDC · 2022</small></div>
+          <div>Центральна гіпотонія. Клінічний маршрут<small>AACPDM · 2019</small></div>
+          <div>Маршрутизація до дитячої ФТ: оцінка великої моторики<small>NHS Grampian · 2020</small></div>
+        </div>
+      </div></div>
+    </div>
   </div>
-</div></section>
+</section>
 
-<section class="sec" id="pytannia"><div class="wrap">
-  <h2>Питання</h2>
-  <div class="faq"><h3>Чи можна завантажити PDF?</h3><p>Так, якщо джерело дозволяє: бібліотека веде на офіційний сайт документа, і там ви відкриваєте чи завантажуєте його. Ми не зберігаємо й не роздаємо файли.</p></div>
-  <div class="faq"><h3>Як увійти?</h3><p>Через ваш акаунт Google — без окремого пароля. Одним доступом можна користуватися на трьох пристроях: телефоні, ноутбуці й робочому компʼютері.</p></div>
-  <div class="faq"><h3>Чи замінює бібліотека клінічне рішення?</h3><p>Ні. Це довідник і полиця з першоджерелами. Рішення щодо дитини ухвалює фахівець.</p></div>
-  <div class="faq"><h3>Як часто оновлюється?</h3><p>Новини — щодня. Нові редакції настанов і нові теми додаємо постійно; збережена копія сторінки цих оновлень не отримує.</p></div>
-  <p class="intro"><a class="link" href="https://biblioteka.ftup.org.ua/oferta" target="_blank" rel="noopener">Публічна оферта</a> · <a class="link" href="https://biblioteka.ftup.org.ua/terms" target="_blank" rel="noopener">Правила користування</a> · <a class="link" href="https://biblioteka.ftup.org.ua/privacy" target="_blank" rel="noopener">Конфіденційність</a></p>
-</div></section>
-
-<section class="sec" id="uviity"><div class="wrap">
-  <div class="join">
-    <h2>Почніть зараз</h2>
-    <p>Увійдіть через Google. Якщо доступу ще немає — бібліотека підкаже, що робити.</p>
-    <a class="btn btn-paper" href="https://biblioteka.ftup.org.ua">Увійти в бібліотеку</a>
+<!-- STATS -->
+<section class="stats">
+  <div class="wrap stats-grid">
+    <div class="stat"><b>1200+</b><span>настанов, оглядів, протоколів і наказів</span></div>
+    <div class="stat"><b>200+</b><span>клінічних тем — від ЦП і кривошиї до PICU і бойової травми</span></div>
+    <div class="stat"><b>530</b><span>ключових документів з тезами «Ключове для ФТ»</span></div>
+    <div class="stat"><b>18</b><span>фахових журналів у щоденних новинах</span></div>
   </div>
-</div></section>
+</section>
+
+<!-- PROBLEM / SOLUTION -->
+<section>
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Навіщо</span>
+      <h2>Доказова практика без годин пошуку</h2>
+      <p class="lead">Настанови є. Але вони розкидані по сайтах асоціацій, журналах і наказах МОЗ — англійською, на десятки сторінок. Бібліотека збирає їх в одному місці й показує головне.</p>
+    </div>
+    <div class="compare">
+      <div class="col bad">
+        <h3>Як зазвичай</h3>
+        <ul>
+          <li>Пошук у Google і PubMed, десятки вкладок і не завжди зрозуміло, що з цього чинне</li>
+          <li>Настанова на 60 сторінок англійською — і немає часу її прочитати перед прийомом</li>
+          <li>Українські накази окремо, міжнародні настанови окремо</li>
+          <li>Сумнів: а чи це взагалі надійне джерело?</li>
+        </ul>
+      </div>
+      <div class="col good">
+        <h3>З Бібліотекою ФТуП</h3>
+        <ul>
+          <li>Одна тема — і поруч накази МОЗ, клінічні настанови, протоколи й огляди</li>
+          <li>«Коротко» і 3–5 тез українською: що робити, як часто, коли скеровувати</li>
+          <li>Позначка «Почати з цього» — з якого документа почати</li>
+          <li>Кожен документ відкривається з офіційного сайту автора чи видавця</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCENARIOS -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Для щоденної роботи</span>
+      <h2>Приходите з питанням — ідете з відповіддю</h2>
+    </div>
+    <div class="scen">
+      <div class="sc"><q>Завтра перша дитина з кривошиєю</q><div class="arrow">→ Тема ВМК</div><p>Чинна настанова APTA 2024, тези українською, критерії скерування до лікаря й виписки. Розібратися — до кави.</p></div>
+      <div class="sc"><q>Батьки питають, чи потрібні устілки при плоскостопості</q><div class="arrow">→ Тема «Гнучка плоскостопість»</div><p>Консенсус 2026 року і систематичні огляди: коли гнучка плоскостопість — це норма і що казати родині.</p></div>
+      <div class="sc"><q>Що каже МОЗ про реабілітацію дітей з ЦП?</q><div class="arrow">→ Українські документи</div><p>Стандарт МОЗ 2025, накази про маршрути, ІРП і катамнез — поруч із міжнародними настановами з тієї ж теми.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="vseredyni" style="padding-top:0">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Що всередині</span>
+      <h2>Ми прочитали документи, щоб ви знайшли головне</h2>
+    </div>
+    <div class="feat">
+      <div class="f"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div><h3>Клінічні теми з ядром</h3><p>Для кожного стану — кілька головних документів: накази, настанови, посібники, огляди. І один, з якого варто почати.</p></div>
+      <div class="f"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg></div><h3>«Ключове для ФТ»</h3><p>3–5 практичних тез українською з посиланням на місце в документі — без переказу на 10 сторінок.</p></div>
+      <div class="f"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 8h14M5 8l3-4M5 8l3 4"/><path d="M19 16H5m14 0l-3-4m3 4l-3 4"/></svg></div><h3>Назви й описи українською</h3><p>Кожен англомовний документ — з перекладеною назвою і коротким описом. Оригінал теж поруч.</p></div>
+      <div class="f"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div><h3>Пошук простими словами</h3><p>«Дитина не сидить», «кривошия вправи», номер наказу — пошук розуміє українську й англійську, синоніми й одруківки.</p></div>
+      <div class="f"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5z"/></svg></div><h3>Блокноти Gemini</h3><p>10 тематичних блокнотів, де можна поставити питання українською й отримати відповідь з посиланнями на джерела.</p></div>
+      <div class="f"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H5l-1 4z"/><path d="M8 9h8M8 12h5"/></svg></div><h3>Новини щодня</h3><p>Свіжі статті з 18 журналів з дитячої фізичної терапії й реабілітації — з назвами українською.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SHOWCASE -->
+<section id="yak" style="padding-top:0">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Як це виглядає</span>
+      <h2>Зручно на телефоні між прийомами і на компʼютері</h2>
+    </div>
+    <div class="show">
+      <figure class="shot">
+        <div class="screen">
+          <div class="ui-top"><b>ФТуП бібліотека</b><div class="ui-tabs"><i class="on">Каталог</i><i>Теми</i><i>Добірки</i><i>Новини</i></div></div>
+          <div class="ui-body">
+            <div class="ui-btns"><span>☰ Розділ: Ортопедія · 102 ▾</span><span>Усі підтеки ▾</span><span>⇅ Спершу ядро ▾</span></div>
+            <div class="ui-card"><b>Маршрутизація до дитячої фізичної терапії при плоскостопості</b><em>ELHT · Paediatric Physiotherapy Referral Guidance for Management of Flat Feet</em><span class="tag">Ядро</span>Протокол · 2025</div>
+            <div class="ui-card"><b>Лікування плоскостопості в дітей. Консенсус на основі систематичного огляду</b><em>CPAM-LRC · Treatment of Pediatric Flatfoot</em><span class="tag">Ядро</span>Настанова · 2026
+              <div class="ui-kp">Безсимптомну гнучку плоскостопість у дітей лише спостерігають; устілки — не рутинно.</div></div>
+          </div>
+        </div>
+        <figcaption><b>Каталог за розділами.</b> Підтеки, сортування «спершу ядро», кольорові типи документів.</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="screen">
+          <div class="ui-top"><b>Добірки</b><div class="ui-tabs"><i>Теми</i><i class="on">Добірки</i></div></div>
+          <div class="ui-body">
+            <div class="ui-card"><b>✦ Блокноти Gemini: запитай українською</b><em>10 блокнотів · відповіді з посиланнями на джерела</em></div>
+            <div class="ui-card"><b>Новачку в дитячій ФТ</b><em>9 документів · правила роботи в Україні, МКФ, сімейно-центрований підхід</em></div>
+            <div class="ui-card"><b>Немовля з ризиком і раннє втручання</b><em>9 документів · рання діагностика ЦП, катамнез</em></div>
+            <div class="ui-card"><b>Місце роботи: ВІТН · PICU · школа · амбулаторія</b><em>що мати під рукою саме там, де ви працюєте</em></div>
+          </div>
+        </div>
+        <figcaption><b>Добірки.</b> Стартові набори документів і блокноти Gemini для питань українською.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- STEPS -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow">Як почати</span><h2>Три кроки до доступу</h2></div>
+    <div class="steps">
+      <div class="step"><h3>Напишіть у Telegram</h3><p>Імʼя, прізвище, посада, місце роботи й пошта Google, з якої входитимете.</p></div>
+      <div class="step"><h3>Отримайте підтвердження</h3><p>Ми відкриємо доступ для вашої пошти — зазвичай протягом дня.</p></div>
+      <div class="step"><h3>Увійдіть через Google</h3><p>Без окремого пароля. Доступ працює на телефоні, ноутбуці й робочому компʼютері.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ACCESS -->
+<section id="dostup" class="access">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Доступ</span>
+      <h2>Зараз — бета-тестування</h2>
+      <p class="lead" style="color:#CFDEE2">Ми відкриваємо бібліотеку поступово, щоб зібрати відгуки фахівців і зробити її зручнішою. Для всіх користувачів бібліотека буде доступна з 1 січня 2027 року.</p>
+    </div>
+    <div class="plans">
+      <div class="plan hl">
+        <div class="who">Учасникам підгрупи</div>
+        <h3>Педіатрична підгрупа УАФТ</h3>
+        <div class="price">Безкоштовно</div>
+        <p>Якщо ви учасник педіатричної підгрупи Української асоціації фізичної терапії (УАФТ), просто напишіть, з якої пошти Google входите.</p>
+        <ul><li>Повний доступ до каталогу, тем і добірок</li><li>«Ключове для ФТ» і блокноти Gemini</li><li>Щоденні новини</li></ul>
+        <a class="btn btn-primary" href="https://t.me/ihor_petrovskyi">Написати в Telegram</a>
+      </div>
+      <div class="plan">
+        <div class="who">Іншим фахівцям</div>
+        <h3>Бета-тестування</h3>
+        <div class="price">Заявка</div>
+        <p>Фізичні терапевти, ерготерапевти, лікарі ФРМ, студенти — напишіть коротко про себе, і ми відкриємо доступ на час тестування. Для всіх користувачів бібліотека відкриється з 1 січня 2027 року.</p>
+        <ul><li>Той самий повний доступ</li><li>Можливість впливати на розвиток бібліотеки своїми відгуками</li></ul>
+        <a class="btn" href="https://t.me/ihor_petrovskyi">Подати заявку в Telegram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section>
+  <div class="wrap trust">
+    <div>
+      <span class="eyebrow">Чому їй можна довіряти</span>
+      <h2>Тільки першоджерела. Жодних «переказів з інтернету»</h2>
+      <ul>
+        <li><i>1</i><div><b>Офіційні джерела.</b> Ми не зберігаємо й не роздаємо файли: кожен документ відкривається з сайту автора, асоціації чи МОЗ.</div></li>
+        <li><i>2</i><div><b>Відбір фахівцем.</b> До бібліотеки потрапляють чинні настанови, систематичні огляди й нормативні документи, а не випадкові статті.</div></li>
+        <li><i>3</i><div><b>Чесні позначки.</b> Ядро, тип документа, рік і мова — видно одразу. Машинний переклад позначено як машинний.</div></li>
+      </ul>
+    </div>
+    <div class="author">
+      <div class="av">ІП</div>
+      <b>Ігор Петровський</b>
+      <small>Дитячий фізичний терапевт · засновник спільноти ФТуП</small>
+      <p>16 років практики з дітьми від народження до підліткового віку. Бібліотеку створено для колег — щоб доказова практика не залежала від знання англійської й вільного вечора на пошук.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="center"><span class="eyebrow">Питання</span><h2>Часті питання</h2></div>
+    <div class="faq">
+      <details><summary>Для кого бібліотека?</summary><p>Для дитячих фізичних терапевтів і суміжних фахівців: ерготерапевтів, лікарів ФРМ, неонатологів, студентів. Матеріали фахові, не для батьків.</p></details>
+      <details><summary>Чи потрібно знати англійську?</summary><p>Ні. Назви, описи, «Коротко» і ключові тези — українською. Англійську статтю можна відкрити в машинному перекладі одним натиском або запитати про неї в блокноті Gemini.</p></details>
+      <details><summary>Чи можна завантажити PDF?</summary><p>Так, якщо джерело це дозволяє: бібліотека веде на офіційний сайт документа, і там ви відкриваєте чи завантажуєте його.</p></details>
+      <details><summary>Як увійти?</summary><p>Через ваш акаунт Google, без окремого пароля. Одним доступом можна користуватися на трьох пристроях.</p></details>
+      <details><summary>Чи замінює бібліотека клінічне рішення?</summary><p>Ні. Це довідник і полиця з першоджерелами. Рішення щодо дитини ухвалює фахівець.</p></details>
+      <details><summary>Як часто оновлюється?</summary><p>Новини — щодня. Нові редакції настанов і нові теми додаємо постійно.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final">
+  <div class="wrap">
+    <h2>Наступне питання з практики — вже з відповіддю</h2>
+    <p class="lead" style="margin:16px auto 0">Учасникам педіатричної підгрупи УАФТ — безкоштовно. Іншим фахівцям — доступ на час бета-тестування, а з 1 січня 2027 року — для всіх користувачів.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#dostup">Отримати доступ</a>
+      <a class="btn btn-ghost" href="https://biblioteka.ftup.org.ua">Увійти в бібліотеку</a>
+    </div>
+  </div>
+</section>
+
 </main>
-<footer class="footer"><div class="wrap">
-  <span>© 2020–2026 ФТуП · Фізична Терапія у Педіатрії</span>
-  <nav aria-label="Посилання"><a href="/podii/">Події</a><a href="/blog/">Блог</a><a href="/materialy/">Матеріали</a><a href="/fakhivtsi/">Фахівці</a><a href="https://t.me/FTUPua" target="_blank" rel="noopener">Telegram-канал</a><a href="https://www.facebook.com/FTUP.ua" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/ftup.ua/" target="_blank" rel="noopener">Instagram</a><a href="https://upex.app" target="_blank" rel="noopener">UPEx</a></nav>
-</div></footer>
-<script>
-(function(){var h=document.querySelector('.header'),b=document.querySelector('.menu-btn');
-b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o)});
-document.addEventListener('touchstart',function(){},{passive:true});
-document.querySelectorAll('.nav a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('open');b.setAttribute('aria-expanded',false)})});})();
-</script>
+
+<footer>
+  <div class="wrap foot">
+    <span>© ФТуП — Фізична Терапія у Педіатрії</span>
+    <nav>
+      <a href="https://biblioteka.ftup.org.ua/oferta">Публічна оферта</a>
+      <a href="https://biblioteka.ftup.org.ua/terms">Правила користування</a>
+      <a href="https://biblioteka.ftup.org.ua/privacy">Конфіденційність</a>
+      <a href="https://t.me/FTUPua">Telegram</a>
+      <a href="https://www.facebook.com/FTUP.ua">Facebook</a>
+      <a href="https://www.instagram.com/ftup.ua/">Instagram</a>
+      <a href="https://upex.app">UPEx</a>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>
