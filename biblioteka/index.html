@@ -98,6 +98,8 @@ header{position:sticky;top:0;z-index:20;background:rgba(246,244,240,.88);backdro
 .ui-res{margin:0 12px;background:#fff;border-radius:10px;overflow:hidden}
 .ui-res div{padding:7px 10px;border-bottom:1px solid #EEF0EF;color:var(--ink);font-size:10.5px;line-height:1.3}
 .ui-res div small{display:block;color:var(--muted);font-size:9px}
+.ui-res .tt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ui-res div small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ui-res .hd{font-size:8.5px;font-weight:700;letter-spacing:.08em;color:var(--muted);background:#FAFAF8}
 
 /* stats */
@@ -229,8 +231,8 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <div class="pills"><span class="pill">Для дитячих ФТ</span><span class="pill">Українською</span><span class="pill">Лише першоджерела</span></div>
-      <h1>Відповідь з настанови за дві хвилини, українською</h1>
+      <div class="pills"><span class="pill">Для дитячих ФТ</span><span class="pill">Українською</span><span class="pill">Офіційні джерела</span></div>
+      <h1>Головне з настанов українською, в одному місці</h1>
       <p class="lead">Бібліотека ФТуП: близько 1200 клінічних настанов, оглядів і наказів МОЗ, розкладених за темами дитячої фізичної терапії. Для кожного документа є опис українською й посилання на офіційне джерело, для ключових — тези «Ключове для ФТ».</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="#dostup">Отримати доступ</a>
@@ -255,12 +257,14 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
         <div class="ui-search">🔍 дитина не сидить</div>
         <div class="ui-res">
           <div class="hd">ТЕМИ</div>
-          <div>Затримка моторного розвитку: ідентифікація й направлення<small>Розвиток дитини · 7 документів</small></div>
-          <div>Типовий моторний розвиток і віхи<small>Розвиток дитини</small></div>
+          <div><span class="tt">Затримка моторного розвитку: ідентифікація й направлення</span><small>Розвиток дитини · Додатки Мінсоцполітики · NICE NG62</small></div>
+          <div><span class="tt">Типовий моторний розвиток і віхи</span><small>Розвиток дитини · Badihian 2017 · Порядок МОЗ · AAP 2022</small></div>
+          <div><span class="tt">Синдром Дауна: моторний розвиток і ФТ</span><small>Генетичні синдроми · Протокол МОЗ · Szabo 2026</small></div>
+          <div class="hd">ДОБІРКИ</div>
+          <div><span class="tt">Затримка моторного розвитку: ідентифікація й направлення</span><small>Блокнот Gemini</small></div>
           <div class="hd">ДОКУМЕНТИ</div>
-          <div>Віхи розвитку для нагляду за розвитком<small>AAP, CDC · 2022</small></div>
-          <div>Центральна гіпотонія. Клінічний маршрут<small>AACPDM · 2019</small></div>
-          <div>Маршрутизація до дитячої ФТ: оцінка великої моторики<small>NHS Grampian · 2020</small></div>
+          <div><span class="tt">Доказові віхи розвитку для інструментів спостереження за розвитком</span><small>AAP, CDC · 2022</small></div>
+          <div><span class="tt">Рекомендації перед направленням на оцінювання розвитку великої моторики</span><small>NHS Grampian · 2020</small></div>
         </div>
       </div></div>
     </div>
@@ -313,7 +317,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
   <div class="wrap">
     <div class="center">
       <span class="eyebrow">Для щоденної роботи</span>
-      <h2>Приходите з питанням, ідете з відповіддю</h2>
+      <h2>Приходите з питанням, знаходите потрібний документ</h2>
     </div>
     <div class="scen">
       <div class="sc"><q>Завтра перша дитина з кривошиєю</q><div class="arrow">→ Тема ВМК</div><p>Чинна настанова APTA 2024, тези українською, критерії скерування до лікаря й виписки. Розібратися можна до кави.</p></div>
@@ -328,14 +332,15 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
   <div class="wrap">
     <div class="center">
       <span class="eyebrow">Що всередині</span>
-      <h2>Ми прочитали документи, щоб ви знайшли головне</h2>
+      <h2>Ми відібрали документи й виділили головне</h2>
+      <p class="lead">Описи й тези підготовлено з допомогою ШІ. Важливе звіряйте з оригіналом документа.</p>
     </div>
     <div class="feat">
       <div class="f"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div><h3>Клінічні теми з ядром</h3><p>Для кожного стану кілька головних документів: накази, настанови, посібники, огляди. І один, з якого варто почати.</p></div>
       <div class="f"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg></div><h3>«Ключове для ФТ»</h3><p>3–5 практичних тез українською з посиланням на місце в документі, без переказу на 10 сторінок.</p></div>
       <div class="f"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 8h14M5 8l3-4M5 8l3 4"/><path d="M19 16H5m14 0l-3-4m3 4l-3 4"/></svg></div><h3>Назви й описи українською</h3><p>Кожен англомовний документ має перекладену назву і короткий опис. Оригінал теж поруч.</p></div>
       <div class="f"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div><h3>Пошук простими словами</h3><p>«Дитина не сидить», «кривошия вправи», номер наказу: пошук розуміє українську й англійську, синоніми й одруківки.</p></div>
-      <div class="f"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5z"/></svg></div><h3>Блокноти Gemini</h3><p>10 тематичних блокнотів, де можна поставити питання українською й отримати відповідь з посиланнями на джерела.</p></div>
+      <div class="f"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5z"/></svg></div><h3>Блокноти Gemini</h3><p>10 тематичних блокнотів, де можна поставити питання українською й отримати відповідь з посиланнями на джерела. Потрібен акаунт Google. ШІ може помилятися, звіряйте з оригіналом.</p></div>
       <div class="f"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H5l-1 4z"/><path d="M8 9h8M8 12h5"/></svg></div><h3>Новини щодня</h3><p>Свіжі статті з фахових журналів з дитячої фізичної терапії й реабілітації з назвами українською.</p></div>
     </div>
   </div>
@@ -424,10 +429,10 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
   <div class="wrap trust">
     <div>
       <span class="eyebrow">Чому їй можна довіряти</span>
-      <h2>Тільки першоджерела. Жодних «переказів з інтернету»</h2>
+      <h2>Лише офіційні джерела. Кожна теза з посиланням на місце в документі</h2>
       <ul>
-        <li><i>1</i><div><b>Офіційні джерела.</b> Кожен документ відкривається з сайту автора, асоціації чи МОЗ.</div></li>
-        <li><i>2</i><div><b>Відбір фахівцем.</b> До бібліотеки потрапляють чинні настанови, систематичні огляди й нормативні документи, а не випадкові статті.</div></li>
+        <li><i>1</i><div><b>Офіційні джерела.</b> Кожен документ відкривається з сайту автора, асоціації чи МОЗ. Усі безкоштовні, деякі сайти просять реєстрацію.</div></li>
+        <li><i>2</i><div><b>Відбір фахівцем.</b> До бібліотеки потрапляють настанови (переважно чинні редакції), систематичні огляди, протоколи й нормативні документи, а не випадкові статті.</div></li>
         <li><i>3</i><div><b>Чесні позначки.</b> Ядро, тип документа й рік видно одразу. Машинний переклад позначено як машинний.</div></li>
       </ul>
     </div>
@@ -449,7 +454,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
       <details><summary>Чи потрібно знати англійську?</summary><p>Ні. Назви, описи, «Коротко» і ключові тези українською. Англійську статтю можна відкрити в машинному перекладі одним натиском або запитати про неї в блокноті Gemini.</p></details>
       <details><summary>Чи можна завантажити PDF?</summary><p>Так, якщо джерело це дозволяє: бібліотека веде на офіційний сайт документа, і там ви відкриваєте чи завантажуєте його.</p></details>
       <details><summary>Як увійти?</summary><p>Через ваш акаунт Google, без окремого пароля. Одним доступом можна користуватися на трьох пристроях.</p></details>
-      <details><summary>Чи замінює бібліотека клінічне рішення?</summary><p>Ні. Це довідник і полиця з першоджерелами. Рішення щодо дитини ухвалює фахівець.</p></details>
+      <details><summary>Чи замінює бібліотека клінічне рішення?</summary><p>Ні. Це довідник і полиця з офіційними джерелами. Рішення щодо дитини ухвалює фахівець.</p></details>
       <details><summary>Як часто оновлюється?</summary><p>Новини щодня. Нові редакції настанов і нові теми додаємо постійно.</p></details>
     </div>
   </div>
@@ -458,7 +463,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
 <!-- FINAL CTA -->
 <section class="final">
   <div class="wrap">
-    <h2>Наступне питання з практики вже з відповіддю</h2>
+    <h2>Наступне питання з практики: знаєте, де шукати</h2>
     <p class="lead" style="margin:16px auto 0">Учасникам педіатричної підгрупи УАФТ безкоштовно. Для всіх фахівців з 1 січня 2027 року за річною підпискою. Питання пишіть у Telegram.</p>
     <div class="cta-row">
       <a class="btn btn-primary" href="#dostup">Отримати доступ</a>
