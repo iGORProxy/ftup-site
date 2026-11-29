@@ -142,14 +142,32 @@ header{position:sticky;top:0;z-index:20;background:rgba(246,244,240,.88);backdro
 @media(max-width:900px){.feat{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.feat{grid-template-columns:1fr}}
 
-/* showcase */
-.show{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:44px;align-items:start}
-.shot{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
-.shot .screen{height:auto;border-radius:0;font-size:12px}
-.shot figcaption{padding:16px 20px;font-size:15px;border-top:1px solid var(--line)}
-.shot figcaption b{color:var(--ink)}
+/* showcase: карусель екранів (як на upex.app) */
+.demo{margin-top:32px;background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);padding:14px}
+.demo-stage{position:relative}
+.demo-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;border-radius:12px;background:var(--bg);outline:none}
+.demo-track::-webkit-scrollbar{display:none}
+.demo-track:focus-visible{box-shadow:0 0 0 3px var(--gold)}
+.demo-slide{flex:0 0 100%;margin:0;scroll-snap-align:start;scroll-snap-stop:always}
+.demo-slide img{display:block;width:100%;height:auto;aspect-ratio:16/9;cursor:zoom-in}
+.demo-nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.94);color:var(--brand);font-size:28px;line-height:1;cursor:pointer;box-shadow:0 6px 18px rgba(18,38,46,.16);z-index:2}
+.demo-prev{left:10px}.demo-next{right:10px}
+.demo-foot{display:flex;justify-content:space-between;align-items:center;gap:8px 16px;flex-wrap:wrap;padding:12px 4px 2px}
+.demo-cap{font-size:15px;font-weight:700;color:var(--ink)}
+.demo-hint{font-size:13px;color:var(--muted)}
+.video{margin-top:32px}
+.video-poster{position:relative;display:block;width:100%;padding:0;border:0;border-radius:var(--radius);overflow:hidden;cursor:pointer;aspect-ratio:16/9;background:#12262E}
+.video-poster img{width:100%;height:100%;object-fit:cover;opacity:.7}
+.video-btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;background:#e33;color:#fff;font-size:28px;display:grid;place-items:center}
+.video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:var(--radius)}
+#demo-lb{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;background:rgba(10,22,30,.9);padding:12px;cursor:zoom-out}
+#demo-lb.on{display:flex}
+#demo-lb img{max-width:100%;max-height:100%;border-radius:8px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+#demo-lb .x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.94);font-size:24px;cursor:pointer}
+#demo-lb .lbn{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.9);font-size:28px;cursor:pointer}
+#demo-lb .lbp{left:10px}#demo-lb .lbx{right:10px}
+@media(max-width:860px){.demo{padding:8px}.demo-nav{display:none}#demo-lb{padding:0}#demo-lb img{border-radius:0}}
 figure{margin:0}
-@media(max-width:860px){.show{grid-template-columns:1fr}}
 
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px;counter-reset:s}
@@ -350,34 +368,31 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
 <section id="yak" style="padding-top:0">
   <div class="wrap">
     <div class="center">
-      <span class="eyebrow">Як це виглядає</span>
-      <h2>Зручно на телефоні між прийомами і на компʼютері</h2>
+      <h2>Як це виглядає</h2>
+      <p class="lead">Десять екранів бібліотеки: від каталогу до щоденних новин</p>
     </div>
-    <div class="show">
-      <figure class="shot">
-        <div class="screen">
-          <div class="ui-top"><b>ФТуП бібліотека</b><div class="ui-tabs"><i class="on">Каталог</i><i>Теми</i><i>Добірки</i><i>Новини</i></div></div>
-          <div class="ui-body">
-            <div class="ui-btns"><span>☰ Розділ: Ортопедія · 102 ▾</span><span>Усі підтеки ▾</span><span>⇅ Спершу ядро ▾</span></div>
-            <div class="ui-card"><b>Маршрутизація до дитячої фізичної терапії при плоскостопості</b><em>ELHT · Paediatric Physiotherapy Referral Guidance for Management of Flat Feet</em><span class="tag">Ядро</span>Протокол · 2025</div>
-            <div class="ui-card"><b>Лікування плоскостопості в дітей. Консенсус на основі систематичного огляду</b><em>CPAM-LRC · Treatment of Pediatric Flatfoot</em><span class="tag">Ядро</span>Настанова · 2026
-              <div class="ui-kp">Безсимптомну гнучку плоскостопість у дітей лише спостерігають; устілки не рутинно.</div></div>
-          </div>
+    <!-- Відео (YouTube), як на upex.app: вписати ідентифікатор у data-yt і прибрати hidden — плеєр вантажиться лише після натискання -->
+    <div class="video" id="video-box" hidden>
+      <button type="button" class="video-poster" id="video-play" data-yt="" aria-label="Відтворити відео про бібліотеку"><img src="img/slide-01-s.webp" alt="" width="1600" height="900" loading="lazy"><span class="video-btn" aria-hidden="true">▶</span></button>
+    </div>
+    <div class="demo" id="demo-box">
+      <div class="demo-stage">
+        <button type="button" class="demo-nav demo-prev" aria-label="Попередній слайд">&#8249;</button>
+        <div class="demo-track" id="demo-track" tabindex="0" aria-roledescription="стрічка слайдів" aria-label="Екрани бібліотеки">
+          <figure class="demo-slide"><img src="img/slide-01-s.webp" srcset="img/slide-01-s.webp 800w, img/slide-01.webp 1600w" sizes="(min-width:1160px) 1100px, 100vw" width="1600" height="900" alt="Каталог за розділами" loading="eager" fetchpriority="high" decoding="async" data-full="img/slide-01.webp"></figure>
+          <figure class="demo-slide"><img src="img/slide-02-s.webp" srcset="img/slide-02-s.webp 800w, img/slide-02.webp 1600w" sizes="(min-width:1160px) 1100px, 100vw" width="1600" height="900" alt="Теми розділу" loading="lazy" decoding="async" data-full="img/slide-02.webp"></figure>
+          <figure class="demo-slide"><img src="img/slide-03-s.webp" srcset="img/slide-03-s.webp 800w, img/slide-03.webp 1600w" sizes="(min-width:1160px) 1100px, 100vw" width="1600" height="900" alt="Уся тема на одній сторінці" loading="lazy" decoding="async" data-full="img/slide-03.webp"></figure>
+          <figure class="demo-slide"><img src="img/slide-04-s.webp" srcset="img/slide-04-s.webp 800w, img/slide-04.webp 1600w" sizes="(min-width:1160px) 1100px, 100vw" width="1600" height="900" alt="Головне з документа українською" loading="lazy" decoding="async" data-full="img/slide-04.webp"></figure>
+          <figure class="demo-slide"><img src="img/slide-05-s.webp" srcset="img/slide-05-s.webp 800w, img/slide-05.webp 1600w" sizes="(min-width:1160px) 1100px, 100vw" width="1600" height="900" alt="Українські документи поруч" loading="lazy" decoding="async" data-full="img/slide-05.webp"></figure>
+          <figure class="demo-slide"><img src="img/slide-06-s.webp" srcset="img/slide-06-s.webp 800w, img/slide-06.webp 1600w" sizes="(min-width:1160px) 1100px, 100vw" width="1600" height="900" alt="Дії на кожній картці" loading="lazy" decoding="async" data-full="img/slide-06.webp"></figure>
+          <figure class="demo-slide"><img src="img/slide-07-s.webp" srcset="img/slide-07-s.webp 800w, img/slide-07.webp 1600w" sizes="(min-width:1160px) 1100px, 100vw" width="1600" height="900" alt="Пошук простими словами" loading="lazy" decoding="async" data-full="img/slide-07.webp"></figure>
+          <figure class="demo-slide"><img src="img/slide-08-s.webp" srcset="img/slide-08-s.webp 800w, img/slide-08.webp 1600w" sizes="(min-width:1160px) 1100px, 100vw" width="1600" height="900" alt="Добірки для старту" loading="lazy" decoding="async" data-full="img/slide-08.webp"></figure>
+          <figure class="demo-slide"><img src="img/slide-09-s.webp" srcset="img/slide-09-s.webp 800w, img/slide-09.webp 1600w" sizes="(min-width:1160px) 1100px, 100vw" width="1600" height="900" alt="Запитайте українською" loading="lazy" decoding="async" data-full="img/slide-09.webp"></figure>
+          <figure class="demo-slide"><img src="img/slide-10-s.webp" srcset="img/slide-10-s.webp 800w, img/slide-10.webp 1600w" sizes="(min-width:1160px) 1100px, 100vw" width="1600" height="900" alt="Нові статті щодня" loading="lazy" decoding="async" data-full="img/slide-10.webp"></figure>
         </div>
-        <figcaption><b>Каталог за розділами.</b> Підтеки, сортування «спершу ядро», кольорові типи документів.</figcaption>
-      </figure>
-      <figure class="shot">
-        <div class="screen">
-          <div class="ui-top"><b>Добірки</b><div class="ui-tabs"><i>Теми</i><i class="on">Добірки</i></div></div>
-          <div class="ui-body">
-            <div class="ui-card"><b>✦ Блокноти Gemini: запитай українською</b><em>10 блокнотів · відповіді з посиланнями на джерела</em></div>
-            <div class="ui-card"><b>Новачку в дитячій ФТ</b><em>9 документів · правила роботи в Україні, МКФ, сімейно-центрований підхід</em></div>
-            <div class="ui-card"><b>Немовля з ризиком і раннє втручання</b><em>9 документів · рання діагностика ЦП, катамнез</em></div>
-            <div class="ui-card"><b>Місце роботи: ВІТН · PICU · школа · амбулаторія</b><em>що мати під рукою саме там, де ви працюєте</em></div>
-          </div>
-        </div>
-        <figcaption><b>Добірки.</b> Стартові набори документів і блокноти Gemini для питань українською.</figcaption>
-      </figure>
+        <button type="button" class="demo-nav demo-next" aria-label="Наступний слайд">&#8250;</button>
+      </div>
+      <div class="demo-foot"><div class="demo-cap" id="demo-cap" aria-live="polite">1 / 10 · Каталог за розділами</div><div class="demo-hint">Натисніть на екран, щоб відкрити на весь екран</div></div>
     </div>
   </div>
 </section>
@@ -488,5 +503,31 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
     </nav>
   </div>
 </footer>
+<div id="demo-lb" role="dialog" aria-modal="true" aria-label="Екран на весь екран"><button type="button" class="x" aria-label="Закрити">&times;</button><button type="button" class="lbn lbp" aria-label="Попередній">&#8249;</button><img alt=""><button type="button" class="lbn lbx" aria-label="Наступний">&#8250;</button></div>
+<script>
+(function(){
+  var track=document.getElementById("demo-track");if(!track)return;
+  var imgs=[].slice.call(track.querySelectorAll("img")),n=imgs.length,cur=0,cap=document.getElementById("demo-cap");
+  function go(i,inst){cur=(i+n)%n;track.scrollTo({left:cur*track.clientWidth,behavior:inst?"auto":"smooth"});}
+  function sync(){var i=Math.round(track.scrollLeft/track.clientWidth);if(i<0||i>=n)return;cur=i;cap.textContent=(i+1)+" / "+n+" · "+imgs[i].alt;}
+  track.addEventListener("scroll",function(){requestAnimationFrame(sync);},{passive:true});
+  addEventListener("resize",function(){go(cur,true);});
+  document.querySelector(".demo-prev").addEventListener("click",function(){go(cur-1);});
+  document.querySelector(".demo-next").addEventListener("click",function(){go(cur+1);});
+  track.addEventListener("keydown",function(e){if(document.getElementById("demo-lb").classList.contains("on"))return;if(e.key==="ArrowRight"){go(cur+1);e.preventDefault();}else if(e.key==="ArrowLeft"){go(cur-1);e.preventDefault();}});
+  /* на весь екран по натисканню: стрілки й ← → гортають, Esc чи тап поза кнопками закриває */
+  var lb=document.getElementById("demo-lb"),big=lb.querySelector("img");
+  function show(i){cur=(i+n)%n;big.src=imgs[cur].getAttribute("data-full");big.alt=imgs[cur].alt;}
+  function close(){lb.classList.remove("on");big.removeAttribute("src");document.body.style.overflow="";go(cur,true);}
+  imgs.forEach(function(im,i){im.addEventListener("click",function(){show(i);lb.classList.add("on");document.body.style.overflow="hidden";});});
+  lb.addEventListener("click",function(e){if(e.target.closest(".lbp")){show(cur-1);}else if(e.target.closest(".lbx")){show(cur+1);}else close();});
+  var sx=null;lb.addEventListener("touchstart",function(e){sx=e.touches[0].clientX;},{passive:true});
+  lb.addEventListener("touchend",function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>50){show(cur+(dx<0?1:-1));e.preventDefault();}});
+  addEventListener("keydown",function(e){if(!lb.classList.contains("on"))return;if(e.key==="Escape")close();else if(e.key==="ArrowRight")show(cur+1);else if(e.key==="ArrowLeft")show(cur-1);});
+  /* відео: плеєр YouTube лише після натискання (youtube-nocookie) */
+  var vb=document.getElementById("video-play");
+  if(vb&&vb.getAttribute("data-yt"))vb.addEventListener("click",function(){var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+vb.getAttribute("data-yt")+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture";f.allowFullscreen=true;f.title="Відео про бібліотеку";vb.replaceWith(f);});
+})();
+</script>
 </body>
 </html>
