@@ -77,7 +77,24 @@ header{position:sticky;top:0;z-index:20;background:rgba(246,244,240,.88);backdro
 .screen{background:var(--bg);border-radius:8px 8px 0 0;overflow:hidden;height:340px;font-size:11px}
 .phone{position:absolute;right:0;bottom:-10px;width:170px;background:#1d2a30;border-radius:30px;padding:9px;box-shadow:0 24px 50px rgba(18,38,46,.28)}
 .phone .screen{border-radius:22px;height:340px}
-@media(max-width:520px){.devices{min-height:380px}.laptop{width:100%}.phone{width:150px}.phone .screen{height:300px}}
+.dev-scale{position:relative;min-height:440px}
+/* Телефон (як на upex.app, 30.11.2026): весь перший екран вміщується — короткі пігулки в один ряд, щільніший заголовок,
+   кнопки на всю ширину, а макет ноутбука й телефона зменшується цілим (масштаб рахує скрипт унизу), нічого не обрізається */
+@media(max-width:600px){
+  .hero{padding:20px 0 36px}
+  .logo span{display:none}
+  .pills{flex-wrap:nowrap;gap:6px;margin-bottom:14px}
+  .pill{font-size:10px;letter-spacing:.02em;padding:5px 9px;white-space:nowrap}
+  h1{font-size:clamp(28px,8.4vw,36px);line-height:1.08;letter-spacing:-.03em}
+  .hero p.lead{font-size:16px;margin:14px 0 20px}
+  .hero .cta-row{flex-direction:column;align-items:stretch;gap:10px}
+  .hero .cta-row .btn{width:100%}
+  .cta-note{font-size:13px}
+  .devices{min-height:0;overflow:hidden}
+  .dev-scale{width:600px;min-height:460px;transform-origin:top left}
+  .stats-grid{gap:10px}.stat{padding:16px}.stat b{font-size:26px}.stat span{font-size:13.5px;line-height:1.4;display:block;margin-top:4px}
+}
+@media(max-width:375px){.pill{font-size:9px;padding:4px 7px;letter-spacing:0}.pills{gap:4px}}
 
 /* mini UI inside mockups */
 .ui-top{display:flex;align-items:center;justify-content:space-between;background:#fff;padding:8px 12px;border-bottom:1px solid var(--line)}
@@ -274,7 +291,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
       <p class="cta-note">Для учасників педіатричної підгрупи УАФТ безкоштовно. Вхід через Google, без окремого пароля.</p>
     </div>
 
-    <div class="devices" aria-hidden="true">
+    <div class="devices" aria-hidden="true"><div class="dev-scale">
       <div class="laptop"><div class="screen">
         <div class="ui-top"><b>ФТуП бібліотека</b><div class="ui-tabs"><i>Каталог</i><i class="on">Теми</i><i>Добірки</i><i>Новини</i></div></div>
         <div class="ui-body">
@@ -298,7 +315,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
           <div class="hd">ДОКУМЕНТИ</div>
           <div><span class="tt">Доказові віхи розвитку для інструментів спостереження за розвитком</span><small>AAP, CDC · 2022</small></div>
           <div><span class="tt">Рекомендації перед направленням на оцінювання розвитку великої моторики</span><small>NHS Grampian · 2020</small></div>
-        </div>
+        </div></div>
       </div></div>
     </div>
   </div>
@@ -556,6 +573,12 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
     </nav>
   </div>
 </footer>
+<script>
+/* макет ноутбука й телефона на вузькому екрані — зменшити цілим, щоб влазив повністю (як на upex.app) */
+(function(){var d=document.querySelector(".devices"),s=d&&d.querySelector(".dev-scale");if(!s)return;
+function fit(){if(innerWidth>600){s.style.transform="";d.style.height="";return;}var k=Math.min(1,d.clientWidth/600);s.style.transform="scale("+k+")";d.style.height=Math.round(480*k)+"px";}
+fit();addEventListener("resize",fit);})();
+</script>
 <div id="demo-lb" role="dialog" aria-modal="true" aria-label="Екран на весь екран"><button type="button" class="x" aria-label="Закрити">&times;</button><button type="button" class="lbn lbp" aria-label="Попередній">&#8249;</button><img alt=""><button type="button" class="lbn lbx" aria-label="Наступний">&#8250;</button></div>
 <script>
 (function(){
