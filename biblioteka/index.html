@@ -142,7 +142,15 @@ header{position:sticky;top:0;z-index:20;background:rgba(246,244,240,.88);backdro
 @media(max-width:900px){.feat{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.feat{grid-template-columns:1fr}}
 
-/* showcase: карусель екранів (як на upex.app) */
+/* showcase */
+.show{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:44px;align-items:start}
+.shot{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.shot .screen{height:auto;border-radius:0;font-size:12px}
+.shot figcaption{padding:16px 20px;font-size:15px;border-top:1px solid var(--line)}
+.shot figcaption b{color:var(--ink)}
+figure{margin:0}
+@media(max-width:860px){.show{grid-template-columns:1fr}}
+/* demo: карусель екранів (як на upex.app) */
 .demo{margin-top:32px;background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);padding:14px}
 .demo-stage{position:relative}
 .demo-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;border-radius:12px;background:var(--bg);outline:none}
@@ -153,8 +161,14 @@ header{position:sticky;top:0;z-index:20;background:rgba(246,244,240,.88);backdro
 .demo-nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.94);color:var(--brand);font-size:28px;line-height:1;cursor:pointer;box-shadow:0 6px 18px rgba(18,38,46,.16);z-index:2}
 .demo-prev{left:10px}.demo-next{right:10px}
 .demo-foot{display:flex;justify-content:space-between;align-items:center;gap:8px 16px;flex-wrap:wrap;padding:12px 4px 2px}
-.demo-cap{font-size:15px;font-weight:700;color:var(--ink)}
-.demo-hint{font-size:13px;color:var(--muted)}
+.demo-head{max-width:760px}
+.demo-head .lead{margin-top:12px}
+.demo{background:#fff;border:1px solid var(--line)}
+.demo-dots{display:flex;gap:8px;flex-wrap:wrap}
+.demo-dots button{width:10px;height:10px;border-radius:50%;border:0;background:var(--line);cursor:pointer;padding:0}
+.demo-dots button[aria-selected="true"]{background:var(--teal);transform:scale(1.25)}
+.demo-cap{font-size:14px;color:var(--muted);font-weight:650}
+.demo-hint{font-size:13px;color:var(--muted);padding:6px 4px 0;margin:0}
 .video{margin-top:32px}
 .video-poster{position:relative;display:block;width:100%;padding:0;border:0;border-radius:var(--radius);overflow:hidden;cursor:pointer;aspect-ratio:16/9;background:#12262E}
 .video-poster img{width:100%;height:100%;object-fit:cover;opacity:.7}
@@ -235,6 +249,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
     <ul>
       <li><a href="#vseredyni">Що всередині</a></li>
       <li><a href="#yak">Як це виглядає</a></li>
+      <li><a href="#demo">Демо</a></li>
       <li><a href="#dostup">Доступ</a></li>
       <li><a href="#faq">Питання</a></li>
       <li><a href="/">Сайт ФТуП</a></li>
@@ -368,6 +383,43 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
 <section id="yak" style="padding-top:0">
   <div class="wrap">
     <div class="center">
+      <span class="eyebrow">Як це виглядає</span>
+      <h2>Зручно на телефоні між прийомами і на компʼютері</h2>
+    </div>
+    <div class="show">
+      <figure class="shot">
+        <div class="screen">
+          <div class="ui-top"><b>ФТуП бібліотека</b><div class="ui-tabs"><i class="on">Каталог</i><i>Теми</i><i>Добірки</i><i>Новини</i></div></div>
+          <div class="ui-body">
+            <div class="ui-btns"><span>☰ Розділ: Ортопедія · 102 ▾</span><span>Усі підтеки ▾</span><span>⇅ Спершу ядро ▾</span></div>
+            <div class="ui-card"><b>Маршрутизація до дитячої фізичної терапії при плоскостопості</b><em>ELHT · Paediatric Physiotherapy Referral Guidance for Management of Flat Feet</em><span class="tag">Ядро</span>Протокол · 2025</div>
+            <div class="ui-card"><b>Лікування плоскостопості в дітей. Консенсус на основі систематичного огляду</b><em>CPAM-LRC · Treatment of Pediatric Flatfoot</em><span class="tag">Ядро</span>Настанова · 2026
+              <div class="ui-kp">Безсимптомну гнучку плоскостопість у дітей лише спостерігають; устілки не рутинно.</div></div>
+          </div>
+        </div>
+        <figcaption><b>Каталог за розділами.</b> Підтеки, сортування «спершу ядро», кольорові типи документів.</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="screen">
+          <div class="ui-top"><b>Добірки</b><div class="ui-tabs"><i>Теми</i><i class="on">Добірки</i></div></div>
+          <div class="ui-body">
+            <div class="ui-card"><b>✦ Блокноти Gemini: запитай українською</b><em>10 блокнотів · відповіді з посиланнями на джерела</em></div>
+            <div class="ui-card"><b>Новачку в дитячій ФТ</b><em>9 документів · правила роботи в Україні, МКФ, сімейно-центрований підхід</em></div>
+            <div class="ui-card"><b>Немовля з ризиком і раннє втручання</b><em>9 документів · рання діагностика ЦП, катамнез</em></div>
+            <div class="ui-card"><b>Місце роботи: ВІТН · PICU · школа · амбулаторія</b><em>що мати під рукою саме там, де ви працюєте</em></div>
+          </div>
+        </div>
+        <figcaption><b>Добірки.</b> Стартові набори документів і блокноти Gemini для питань українською.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- DEMO: карусель екранів (як розділ «Демо» на upex.app) -->
+<section id="demo" style="padding-top:0">
+  <div class="wrap">
+    <div class="demo-head">
+      <span class="eyebrow">Демо</span>
       <h2>Як це виглядає</h2>
       <p class="lead">Десять екранів бібліотеки: від каталогу до щоденних новин</p>
     </div>
@@ -392,7 +444,8 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
         </div>
         <button type="button" class="demo-nav demo-next" aria-label="Наступний слайд">&#8250;</button>
       </div>
-      <div class="demo-foot"><div class="demo-cap" id="demo-cap" aria-live="polite">1 / 10 · Каталог за розділами</div><div class="demo-hint">Натисніть на екран, щоб відкрити на весь екран</div></div>
+      <div class="demo-foot"><div class="demo-dots" role="tablist"><button type="button" role="tab" aria-label="Слайд 1: Каталог за розділами" aria-selected="true" data-go="0"></button><button type="button" role="tab" aria-label="Слайд 2: Теми розділу" aria-selected="false" data-go="1"></button><button type="button" role="tab" aria-label="Слайд 3: Уся тема на одній сторінці" aria-selected="false" data-go="2"></button><button type="button" role="tab" aria-label="Слайд 4: Головне з документа українською" aria-selected="false" data-go="3"></button><button type="button" role="tab" aria-label="Слайд 5: Українські документи поруч" aria-selected="false" data-go="4"></button><button type="button" role="tab" aria-label="Слайд 6: Дії на кожній картці" aria-selected="false" data-go="5"></button><button type="button" role="tab" aria-label="Слайд 7: Пошук простими словами" aria-selected="false" data-go="6"></button><button type="button" role="tab" aria-label="Слайд 8: Добірки для старту" aria-selected="false" data-go="7"></button><button type="button" role="tab" aria-label="Слайд 9: Запитайте українською" aria-selected="false" data-go="8"></button><button type="button" role="tab" aria-label="Слайд 10: Нові статті щодня" aria-selected="false" data-go="9"></button></div><div class="demo-cap" id="demo-cap" aria-live="polite">1 / 10 · Каталог за розділами</div></div>
+      <p class="demo-hint">Натисніть на екран, щоб відкрити його на весь екран.</p>
     </div>
   </div>
 </section>
@@ -509,7 +562,9 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(
   var track=document.getElementById("demo-track");if(!track)return;
   var imgs=[].slice.call(track.querySelectorAll("img")),n=imgs.length,cur=0,cap=document.getElementById("demo-cap");
   function go(i,inst){cur=(i+n)%n;track.scrollTo({left:cur*track.clientWidth,behavior:inst?"auto":"smooth"});}
-  function sync(){var i=Math.round(track.scrollLeft/track.clientWidth);if(i<0||i>=n)return;cur=i;cap.textContent=(i+1)+" / "+n+" · "+imgs[i].alt;}
+  var dots=[].slice.call(document.querySelectorAll(".demo-dots button"));
+  function sync(){var i=Math.round(track.scrollLeft/track.clientWidth);if(i<0||i>=n)return;cur=i;cap.textContent=(i+1)+" / "+n+" · "+imgs[i].alt;dots.forEach(function(d,k){d.setAttribute("aria-selected",k===i?"true":"false");});}
+  dots.forEach(function(d){d.addEventListener("click",function(){go(+d.getAttribute("data-go"));});});
   track.addEventListener("scroll",function(){requestAnimationFrame(sync);},{passive:true});
   addEventListener("resize",function(){go(cur,true);});
   document.querySelector(".demo-prev").addEventListener("click",function(){go(cur-1);});
